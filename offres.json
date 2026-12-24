@@ -1,0 +1,994 @@
+[
+  {
+    "nom": "Promenade de chiens",
+    "familles": [
+      "Animaux"
+    ],
+    "prix": "15 €",
+    "unite": "promenade individuelle de 30 min",
+    "texte": "Une sortie individuelle de 30 minutes reprend le parcours habituel de votre chien.",
+    "question": "Comment réagit votre chien quand il croise un autre animal ?",
+    "information": true
+  },
+  {
+    "nom": "Garde de chiens à domicile",
+    "familles": [
+      "Animaux"
+    ],
+    "prix": "45 €",
+    "unite": "présence 2 h chez le client",
+    "texte": "La formule prévoit deux heures de présence chez vous en suivant les habitudes de votre chien.",
+    "question": "Quelle routine souhaitez-vous conserver pendant ces deux heures ?",
+    "information": true
+  },
+  {
+    "nom": "Hébergement d'animaux",
+    "familles": [
+      "Animaux"
+    ],
+    "prix": "Sur devis",
+    "unite": "nuit, selon espèce et conditions",
+    "texte": "L’étude de l’accueil à la nuitée tient compte des besoins de votre animal et des conditions d’hébergement.",
+    "question": "Pour quelle espèce cherchez-vous un hébergement ?",
+    "information": true
+  },
+  {
+    "nom": "Visites de chats et petits animaux",
+    "familles": [
+      "Animaux"
+    ],
+    "prix": "15 €",
+    "unite": "visite 25 min",
+    "texte": "Une visite de 25 minutes prévoit eau, nourriture et nouvelles de votre animal selon vos consignes.",
+    "question": "Quels gestes faut-il prévoir à chaque passage ?",
+    "information": true
+  },
+  {
+    "nom": "Accompagnement chez le vétérinaire",
+    "familles": [
+      "Animaux"
+    ],
+    "prix": "39 €",
+    "unite": "1 h sans transport motorisé",
+    "texte": "Vous gardez votre animal avec vous pendant le trajet à pied et je vous aide à repérer le chemin jusqu’à la clinique.",
+    "question": "Quelle est la durée estimée du trajet à pied ?",
+    "information": true
+  },
+  {
+    "nom": "Courses alimentaires",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "29 €",
+    "unite": "45 min, achats prépayés",
+    "texte": "Le service couvre un panier prépayé de produits sans réfrigération livré dans le quartier.",
+    "question": "Quel poids représente votre panier ?",
+    "information": false
+  },
+  {
+    "nom": "Récupération de colis",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "17 €",
+    "unite": "retrait 20 min",
+    "texte": "Le retrait au point relais comprend la remise en main propre après vérification des conditions de procuration.",
+    "question": "Le point relais autorise-t-il le retrait par un tiers ?",
+    "information": false
+  },
+  {
+    "nom": "Retrait de commandes en magasin",
+    "familles": [
+      "Conciergerie de quartier",
+      "Logistique de proximité"
+    ],
+    "prix": "17 €",
+    "unite": "retrait 20 min",
+    "texte": "Votre commande déjà réglée est retirée en boutique et remise en main propre dans le quartier.",
+    "question": "Quel est le volume de la commande prête à retirer ?",
+    "information": false
+  },
+  {
+    "nom": "Dépôt de vêtements au pressing",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "17 €",
+    "unite": "dépôt 20 min",
+    "texte": "Le dépôt au pressing de votre choix comprend la restitution du ticket et suppose un règlement direct de votre part.",
+    "question": "Combien de pièces souhaitez-vous déposer ?",
+    "information": false
+  },
+  {
+    "nom": "Remise de clés",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "19 €",
+    "unite": "rendez-vous de 20 min",
+    "texte": "Sur votre accord écrit, les clés sont confiées à la personne désignée contre reçu.",
+    "question": "Quel créneau avez-vous convenu pour la remise ?",
+    "information": false
+  },
+  {
+    "nom": "Ouverture de logement aux artisans",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "25 €",
+    "unite": "présence 30 min",
+    "texte": "Sur votre autorisation écrite, la visite couvre l’ouverture au professionnel désigné sans réception des travaux.",
+    "question": "Quelle durée de présence l’intervention exige-t-elle ?",
+    "information": false
+  },
+  {
+    "nom": "Attente de livreurs",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "35 €",
+    "unite": "attente 1 h",
+    "texte": "Une heure de présence sur place permet d’accueillir le livreur et de vous signaler son passage.",
+    "question": "Quelle plage de livraison le transporteur annonce-t-il ?",
+    "information": false
+  },
+  {
+    "nom": "Vérification de logements inoccupés",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "23 €",
+    "unite": "passage 25 min et compte rendu",
+    "texte": "Un passage ponctuel permet de vérifier visuellement les points convenus, comme une fuite apparente, et de vous en rendre compte.",
+    "question": "Quels points souhaitez-vous faire vérifier ?",
+    "information": false
+  },
+  {
+    "nom": "Relève du courrier",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "15 €",
+    "unite": "passage 15 min",
+    "texte": "Les enveloppes restent fermées et sont déposées à l’endroit convenu dans le logement.",
+    "question": "À quelle fréquence souhaitez-vous vider la boîte aux lettres ?",
+    "information": false
+  },
+  {
+    "nom": "Arrosage des plantes",
+    "familles": [
+      "Conciergerie de quartier"
+    ],
+    "prix": "18 €",
+    "unite": "passage 20 min",
+    "texte": "Un passage de 20 minutes permet d’arroser vos pots selon les quantités indiquées.",
+    "question": "Combien de pots faut-il arroser ?",
+    "information": false
+  },
+  {
+    "nom": "Ménage ponctuel",
+    "familles": [
+      "Entretien et organisation du domicile"
+    ],
+    "prix": "60 €",
+    "unite": "2 h, matériel fourni",
+    "texte": "Deux heures de ménage ciblent vos pièces prioritaires avec les produits et le matériel disponibles chez vous.",
+    "question": "Quelles pièces souhaitez-vous traiter en priorité ?",
+    "information": false
+  },
+  {
+    "nom": "Nettoyage des vitres",
+    "familles": [
+      "Entretien et organisation du domicile"
+    ],
+    "prix": "35 €",
+    "unite": "1 h de plain-pied",
+    "texte": "Le nettoyage porte sur les vitres accessibles depuis le sol avec votre matériel.",
+    "question": "Combien de faces vitrées sont accessibles depuis le sol ?",
+    "information": false
+  },
+  {
+    "nom": "Montage de meubles en kit",
+    "familles": [
+      "Entretien et organisation du domicile"
+    ],
+    "prix": "35 €",
+    "unite": "1 h, meuble simple",
+    "texte": "Le montage concerne un petit meuble autonome manipulable seul et sans fixation murale obligatoire.",
+    "question": "Quelle référence figure sur la notice du meuble ?",
+    "information": false
+  },
+  {
+    "nom": "Tonte de pelouse",
+    "familles": [
+      "Jardinage et extérieur"
+    ],
+    "prix": "38 €",
+    "unite": "1 h, tondeuse fournie",
+    "texte": "Une heure de tonte couvre la zone convenue avec une tondeuse fournie sur place.",
+    "question": "Quelle surface de pelouse souhaitez-vous faire tondre ?",
+    "information": true
+  },
+  {
+    "nom": "Désherbage manuel",
+    "familles": [
+      "Jardinage et extérieur"
+    ],
+    "prix": "36 €",
+    "unite": "1 h",
+    "texte": "Le retrait manuel des herbes cible vos massifs prioritaires sans produit chimique.",
+    "question": "Quelle surface faut-il désherber ?",
+    "information": true
+  },
+  {
+    "nom": "Entretien de plantes d'intérieur",
+    "familles": [
+      "Jardinage et extérieur"
+    ],
+    "prix": "25 €",
+    "unite": "30 min",
+    "texte": "Une séance de 30 minutes comprend le retrait des feuilles sèches et un dépoussiérage adapté aux plantes.",
+    "question": "Quelles plantes souhaitez-vous entretenir ?",
+    "information": true
+  },
+  {
+    "nom": "Rempotage",
+    "familles": [
+      "Jardinage et extérieur"
+    ],
+    "prix": "32 €",
+    "unite": "45 min hors fournitures",
+    "texte": "Le rempotage utilise les pots et le terreau que vous avez préparés.",
+    "question": "Quel est le diamètre du plus grand pot à manipuler ?",
+    "information": true
+  },
+  {
+    "nom": "Arrosage de jardins",
+    "familles": [
+      "Jardinage et extérieur"
+    ],
+    "prix": "24 €",
+    "unite": "30 min",
+    "texte": "Une demi-heure d’arrosage cible les zones convenues avec votre matériel selon les restrictions locales.",
+    "question": "Quelles zones du jardin sont prioritaires ?",
+    "information": true
+  },
+  {
+    "nom": "Ramassage de feuilles",
+    "familles": [
+      "Jardinage et extérieur"
+    ],
+    "prix": "32 €",
+    "unite": "1 h",
+    "texte": "Les feuilles sont regroupées en une heure à l’endroit convenu sur votre terrain, sans évacuation.",
+    "question": "Quelle surface est couverte de feuilles ?",
+    "information": true
+  },
+  {
+    "nom": "Aide à la compréhension de courriers",
+    "familles": [
+      "Assistance aux particuliers"
+    ],
+    "prix": "25 €",
+    "unite": "30 min, un courrier",
+    "texte": "En 30 minutes, nous repérons ensemble la demande, les pièces mentionnées et la date indiquée dans votre courrier.",
+    "question": "Quel passage souhaitez-vous éclaircir sans communiquer de données personnelles ?",
+    "information": false
+  },
+  {
+    "nom": "Rédaction de lettres",
+    "familles": [
+      "Assistance aux particuliers"
+    ],
+    "prix": "35 €",
+    "unite": "une page courante",
+    "texte": "Vous recevez un projet de lettre courante d’une page à relire et à envoyer vous-même.",
+    "question": "Quel résultat attendez-vous de cette lettre ?",
+    "information": false
+  },
+  {
+    "nom": "Rangement de documents administratifs",
+    "familles": [
+      "Assistance aux particuliers"
+    ],
+    "prix": "35 €",
+    "unite": "1 h",
+    "texte": "En une heure, nous classons ensemble vos papiers par thème et par date en conservant les originaux.",
+    "question": "Quelle catégorie de documents souhaitez-vous retrouver plus facilement ?",
+    "information": false
+  },
+  {
+    "nom": "Numérisation de papiers et photos",
+    "familles": [
+      "Assistance aux particuliers"
+    ],
+    "prix": "35 €",
+    "unite": "1 h sur scanner disponible",
+    "texte": "Avec votre scanner, les copies sont nommées et rangées dans un dossier sur votre appareil.",
+    "question": "Quel type de scanner avez-vous à disposition ?",
+    "information": false
+  },
+  {
+    "nom": "Prise de rendez-vous à la demande",
+    "familles": [
+      "Assistance aux particuliers"
+    ],
+    "prix": "19 €",
+    "unite": "deux appels maximum",
+    "texte": "La formule prévoit jusqu’à deux appels autorisés pour solliciter un créneau selon vos préférences.",
+    "question": "Quels créneaux vous conviendraient ?",
+    "information": false
+  },
+  {
+    "nom": "Aide à la recherche de logement",
+    "familles": [
+      "Assistance aux particuliers"
+    ],
+    "prix": "39 €",
+    "unite": "1 h de tri",
+    "texte": "Nous trions ensemble les annonces publiques pendant une heure selon vos critères et vous gardez la main sur les démarches.",
+    "question": "Quel est votre budget mensuel charges comprises ?",
+    "information": false
+  },
+  {
+    "nom": "Aide à la recherche de prestations",
+    "familles": [
+      "Assistance aux particuliers"
+    ],
+    "prix": "39 €",
+    "unite": "1 h de recherche",
+    "texte": "Une heure de recherche permet de comparer dans un tableau les prix publiés et les prestations incluses.",
+    "question": "Quel critère doit primer dans la comparaison ?",
+    "information": false
+  },
+  {
+    "nom": "Accompagnement dans des déplacements non médicaux (uniquement si pas besoin de voiture)",
+    "familles": [
+      "Assistance aux particuliers"
+    ],
+    "prix": "38 €",
+    "unite": "accompagnement 1 h",
+    "texte": "Une heure d’accompagnement permet de repérer ensemble votre itinéraire à pied ou en transport public, chacun avec son titre.",
+    "question": "Quel trajet entre quartiers souhaitez-vous repérer ?",
+    "information": true
+  },
+  {
+    "nom": "Initiation aux smartphones et ordinateurs",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "49 €",
+    "unite": "1 h individuelle à distance",
+    "texte": "Je vous guide à distance pendant une heure pour refaire vous-même un geste courant sur votre appareil.",
+    "question": "Quelle manipulation souhaitez-vous apprendre ?",
+    "information": false
+  },
+  {
+    "nom": "Initiation à l'intelligence artificielle",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "49 €",
+    "unite": "1 h avec trois exemples et mémo métier",
+    "texte": "Je propose trois exercices sur des données fictives et un mémo pour réutiliser les consignes dans votre métier.",
+    "question": "Quelle tâche aimeriez-vous simplifier ?",
+    "information": false
+  },
+  {
+    "nom": "Configuration d'imprimantes",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "49 €",
+    "unite": "45 min sur place, imprimante compatible",
+    "texte": "Je propose une séance sur place de 45 minutes pour connecter votre imprimante compatible et lancer une page d’essai.",
+    "question": "Quel est le modèle exact de votre imprimante ?",
+    "information": false
+  },
+  {
+    "nom": "Installation et prise en main de logiciels",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "45 €",
+    "unite": "un logiciel, licence fournie",
+    "texte": "Je vous accompagne pour installer un logiciel avec votre licence et effectuer une première tâche.",
+    "question": "Quel logiciel souhaitez-vous utiliser ?",
+    "information": false
+  },
+  {
+    "nom": "Aide à organiser ses fichiers numériques",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "45 €",
+    "unite": "1 h sur copie",
+    "texte": "Je vous propose de classer une copie de vos fichiers pendant une heure selon une règle de nommage facile à reprendre.",
+    "question": "Quels documents avez-vous du mal à retrouver ?",
+    "information": false
+  },
+  {
+    "nom": "Sauvegarde de photos et documents",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "49 €",
+    "unite": "1 h, support client, délai de transfert à borner",
+    "texte": "Je vous accompagne pendant une heure pour copier vos dossiers sur votre support et vérifier l’ouverture de quelques fichiers.",
+    "question": "Quel volume souhaitez-vous sauvegarder ?",
+    "information": false
+  },
+  {
+    "nom": "Numérisation de photographies anciennes",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "45 €",
+    "unite": "1 h, sans restauration",
+    "texte": "Je propose une heure de numérisation et de classement de vos photos anciennes, sans retouche des images.",
+    "question": "Dans quel format se présentent les originaux ?",
+    "information": false
+  },
+  {
+    "nom": "Création de tableaux Excel",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "45 €",
+    "unite": "un classeur, deux feuilles, trois formules simples",
+    "texte": "Je prépare un classeur de deux feuilles avec trois formules simples au maximum pour recalculer vos totaux.",
+    "question": "Quel calcul refaites-vous souvent à la main ?",
+    "information": false
+  },
+  {
+    "nom": "Création de formulaires en ligne",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "59 €",
+    "unite": "un formulaire de dix champs, sans intégration",
+    "texte": "Je prépare un formulaire de dix champs maximum pour recueillir les inscriptions à votre événement dans votre outil existant.",
+    "question": "Quelles informations sont indispensables à l’inscription ?",
+    "information": false
+  },
+  {
+    "nom": "Mise en place d'espaces Notion",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "99 €",
+    "unite": "une base et deux vues",
+    "texte": "Je regroupe vos tâches dans une base Notion avec deux vues, par exemple par échéance et par responsable.",
+    "question": "Comment suivez-vous les tâches aujourd’hui ?",
+    "information": false
+  },
+  {
+    "nom": "Création et maintenance de sites web simples",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "450 €",
+    "unite": "une page, contenus fournis, hors hébergement et domaine",
+    "texte": "Je propose une page web présentant vos services et vos coordonnées à partir de vos textes et images, hors hébergement et nom de domaine.",
+    "question": "Quelle action attendez-vous des visiteurs ?",
+    "information": false
+  },
+  {
+    "nom": "Automatisation de tâches répétitives",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "149 €",
+    "unite": "deux outils, un scénario, sans licence à acheter",
+    "texte": "Je prépare un scénario reliant deux outils déjà disponibles pour éviter une double saisie.",
+    "question": "Quelles données recopiez-vous d’un outil à l’autre ?",
+    "information": false
+  },
+  {
+    "nom": "Assistance informatique à distance",
+    "familles": [
+      "Services numériques et informatiques"
+    ],
+    "prix": "29 €",
+    "unite": "30 min, ou 49 € pour 1 h",
+    "texte": "Je vous guide à distance pendant 30 minutes pour examiner un blocage en vous laissant la main sur votre appareil.",
+    "question": "À quelle étape le problème apparaît-il ?",
+    "information": false
+  },
+  {
+    "nom": "Réécriture de courriers",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "29 €",
+    "unite": "une page existante",
+    "texte": "Je reformule votre courrier d’une page pour que le destinataire repère dès le début votre demande et les faits utiles.",
+    "question": "Quelle réponse attendez-vous du destinataire ?",
+    "information": false
+  },
+  {
+    "nom": "Correction orthographique",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "29 €",
+    "unite": "1 000 mots, orthographe seule",
+    "texte": "Je corrige l’orthographe de votre texte de 1 000 mots maximum en conservant votre style.",
+    "question": "Combien de mots comporte le texte ?",
+    "information": false
+  },
+  {
+    "nom": "Transcription d'enregistrements",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "39 €",
+    "unite": "10 min audio clair, deux voix",
+    "texte": "Je retranscris dix minutes d’entretien clair en distinguant les deux voix dans le document.",
+    "question": "Combien de personnes parlent dans l’extrait ?",
+    "information": false
+  },
+  {
+    "nom": "Sous-titrage de vidéos",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "49 €",
+    "unite": "5 min vidéo, même langue",
+    "texte": "Je prépare des sous-titres synchronisés dans la langue de votre vidéo pour un extrait de cinq minutes maximum.",
+    "question": "Quel format de sous-titres utilisez-vous ?",
+    "information": false
+  },
+  {
+    "nom": "Traduction non assermentée",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "35 €",
+    "unite": "300 mots courants, paire linguistique maîtrisée",
+    "texte": "Je propose une traduction non certifiée de 300 mots courants après vérification des langues demandées.",
+    "question": "Quelle combinaison de langues recherchez-vous ?",
+    "information": false
+  },
+  {
+    "nom": "Rédaction de CV et lettres de motivation",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "89 €",
+    "unite": "CV et lettre pour une offre",
+    "texte": "Je prépare un CV et une lettre pour une offre précise en m’appuyant sur les expériences que vous confirmez.",
+    "question": "Quelle annonce souhaitez-vous cibler ?",
+    "information": false
+  },
+  {
+    "nom": "Rédaction de fiches produits",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "65 €",
+    "unite": "cinq fiches de 80 mots chacune au plus, titres et contrôle",
+    "texte": "Je reprends cinq titres et descriptions de 80 mots maximum chacun dans un tableau avant et après pour faciliter les comparaisons.",
+    "question": "Quelles références souhaitez-vous présenter ensemble ?",
+    "information": false
+  },
+  {
+    "nom": "Création de newsletters",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "95 €",
+    "unite": "une édition de 400 mots, sans envoi",
+    "texte": "Je rédige une newsletter de 400 mots à partir de votre programme et vous remets le texte pour validation et envoi par votre équipe.",
+    "question": "Quel événement souhaitez-vous mettre en avant ?",
+    "information": false
+  },
+  {
+    "nom": "Rédaction d'articles de blog",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "145 €",
+    "unite": "700 mots, sources fournies",
+    "texte": "Je rédige un article de 700 mots à partir de vos sources en répondant à une question fréquente de vos clients.",
+    "question": "Quelle question revient le plus souvent ?",
+    "information": false
+  },
+  {
+    "nom": "Mise en forme de présentations",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "119 €",
+    "unite": "huit diapositives avec restructuration",
+    "texte": "Je restructure huit diapositives en clarifiant les titres et en harmonisant la mise en page.",
+    "question": "Quelle décision la présentation doit-elle faciliter ?",
+    "information": false
+  },
+  {
+    "nom": "Création de menus et cartes de restaurants",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "59 €",
+    "unite": "une page existante, 25 lignes, source modifiable",
+    "texte": "Je reprends une page de votre carte de 25 lignes maximum et vous livre un PDF et un fichier modifiable après validation des prix et allergènes par votre équipe.",
+    "question": "Quelle partie de la carte change prochainement ?",
+    "information": false
+  },
+  {
+    "nom": "Création d'affiches et flyers",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "95 €",
+    "unite": "un recto numérique, textes et visuels fournis",
+    "texte": "Je transforme vos textes et visuels en une affiche ou un flyer numérique recto mettant en évidence la date, le lieu et la réservation.",
+    "question": "Où le visuel sera-t-il diffusé ?",
+    "information": false
+  },
+  {
+    "nom": "Description de biens à vendre",
+    "familles": [
+      "Écriture, communication et traduction"
+    ],
+    "prix": "39 €",
+    "unite": "une annonce de 200 mots, faits fournis",
+    "texte": "Je rédige une annonce de 200 mots maximum à partir de vos indications sur le bien, son état et ses caractéristiques.",
+    "question": "Quelles caractéristiques pouvez-vous confirmer ?",
+    "information": false
+  },
+  {
+    "nom": "Saisie de données",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "35 €",
+    "unite": "1 h",
+    "texte": "Je consacre une heure à reporter les données que vous fournissez dans un tableau structuré et à signaler les cases ambiguës.",
+    "question": "Quel est le format du document source ?",
+    "information": false
+  },
+  {
+    "nom": "Enrichissement de catalogues produits",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "55 €",
+    "unite": "dix références, trois champs fournis",
+    "texte": "Je complète trois champs pour chacune de dix références à partir de vos données et je signale les valeurs manquantes.",
+    "question": "Quels champs souhaitez-vous compléter ?",
+    "information": false
+  },
+  {
+    "nom": "Classement de dossiers numériques",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "39 €",
+    "unite": "1 h",
+    "texte": "Je propose une heure de classement sur copie avec une arborescence et une règle de nommage réutilisables.",
+    "question": "Quel dossier souhaitez-vous traiter en priorité ?",
+    "information": false
+  },
+  {
+    "nom": "Retranscription de comptes rendus",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "69 €",
+    "unite": "synthèse de 20 min audio clair",
+    "texte": "Je synthétise vingt minutes de réunion enregistrée en séparant les décisions, les actions et les questions ouvertes.",
+    "question": "Quel usage ferez-vous du compte rendu ?",
+    "information": false
+  },
+  {
+    "nom": "Recherche documentaire",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "55 €",
+    "unite": "1 h avec sources",
+    "texte": "Je consacre une heure à votre question et rassemble les éléments trouvés avec les liens vers leurs sources.",
+    "question": "Quelle question précise cherchez-vous à trancher ?",
+    "information": false
+  },
+  {
+    "nom": "Veille concurrentielle",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "129 €",
+    "unite": "trois concurrents, cinq critères, une synthèse",
+    "texte": "Je compare les offres publiques de trois concurrents sur cinq critères et vous remets une synthèse datée.",
+    "question": "Quels concurrents souhaitez-vous comparer ?",
+    "information": false
+  },
+  {
+    "nom": "Prospection et qualification de fichiers professionnels dans le respect du RGPD",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "49 €",
+    "unite": "1 h sur fichier licite fourni",
+    "texte": "Je propose une heure de tri et de qualification de votre fichier professionnel après vérification de sa provenance et des oppositions, sans envoi de messages.",
+    "question": "Comment avez-vous constitué ce fichier ?",
+    "information": false
+  },
+  {
+    "nom": "Gestion ponctuelle de réseaux sociaux",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "95 €",
+    "unite": "trois publications pour un réseau, sans modération",
+    "texte": "Je prépare trois publications pour un réseau à partir de vos actualités, à valider avant diffusion par votre équipe.",
+    "question": "Quelle actualité souhaitez-vous annoncer ?",
+    "information": false
+  },
+  {
+    "nom": "Actualisation de fiches Google Business",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "65 €",
+    "unite": "une fiche, cinq modifications, accès délégué",
+    "texte": "Je prépare jusqu’à cinq modifications de votre fiche Google et les applique après validation avec un accès délégué.",
+    "question": "Quelles informations ont changé ?",
+    "information": false
+  },
+  {
+    "nom": "Mise à jour de sites vitrines",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "55 €",
+    "unite": "1 h de contenu sur site existant",
+    "texte": "Je propose une heure de mise à jour sur votre site existant en préparant les modifications de contenu pour validation.",
+    "question": "Quelle page souhaitez-vous actualiser ?",
+    "information": false
+  },
+  {
+    "nom": "Création de supports de formation",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "149 €",
+    "unite": "guide de quatre pages à partir d’une procédure fournie",
+    "texte": "Je transforme votre procédure en un guide de quatre pages avec étapes et points de contrôle.",
+    "question": "Quel geste les participants doivent-ils savoir reproduire ?",
+    "information": false
+  },
+  {
+    "nom": "Inventaires ponctuels",
+    "familles": [
+      "Petits services aux entreprises",
+      "Services aux commerçants"
+    ],
+    "prix": "72 €",
+    "unite": "2 h, équipement client",
+    "texte": "Je propose un comptage de deux heures sur une zone définie avec votre matériel et un relevé des écarts constatés.",
+    "question": "Quel rayon souhaitez-vous inventorier ?",
+    "information": false
+  },
+  {
+    "nom": "Assistance administrative externalisée",
+    "familles": [
+      "Petits services aux entreprises"
+    ],
+    "prix": "39 €",
+    "unite": "1 h",
+    "texte": "Je consacre une heure au suivi de vos dossiers dans un tableau séparant les pièces reçues des éléments manquants.",
+    "question": "Quel type de dossier souhaitez-vous suivre ?",
+    "information": false
+  },
+  {
+    "nom": "Assistant logistique lors de salons",
+    "familles": [
+      "Événementiel et loisirs"
+    ],
+    "prix": "105 €",
+    "unite": "bloc autonome de 3 h",
+    "texte": "Je prépare votre stand en trois heures à partir de votre plan, en disposant les supports fournis et en listant les éléments manquants.",
+    "question": "Quel résultat attendez-vous sur le stand avant l’ouverture ?",
+    "information": false
+  },
+  {
+    "nom": "Impression 3D à la demande",
+    "familles": [
+      "Fabrication et personnalisation"
+    ],
+    "prix": "Sur devis",
+    "unite": "selon matière, machine et finition",
+    "texte": "Je chiffre la fabrication de votre maquette décorative à partir d’un fichier dont vous détenez les droits, en précisant matière et finition.",
+    "question": "Quelles dimensions souhaitez-vous pour la pièce finie ?",
+    "information": true
+  },
+  {
+    "nom": "Réalisation de relevés de prix",
+    "familles": [
+      "Services aux commerçants"
+    ],
+    "prix": "39 €",
+    "unite": "1 h, un magasin",
+    "texte": "Je relève pendant une heure les prix affichés dans un magasin et vous remets un tableau indiquant les formats et les promotions observées.",
+    "question": "Quelles références souhaitez-vous comparer en priorité ?",
+    "information": false
+  },
+  {
+    "nom": "Mise à jour des catalogues produits",
+    "familles": [
+      "Services aux commerçants"
+    ],
+    "prix": "39 €",
+    "unite": "1 h de mise à jour sans rédaction",
+    "texte": "Je mets à jour les prix et les références de votre catalogue pendant une heure à partir de votre fichier fournisseur, en conservant les descriptions.",
+    "question": "Quel fichier fait foi pour cette mise à jour ?",
+    "information": false
+  },
+  {
+    "nom": "Contrôle des fiches produits en ligne",
+    "familles": [
+      "Services aux commerçants"
+    ],
+    "prix": "45 €",
+    "unite": "dix fiches, quatre contrôles par fiche",
+    "texte": "Je compare le titre, le prix, le visuel et la disponibilité de dix fiches en ligne à vos données de référence.",
+    "question": "Quelle collection souhaitez-vous vérifier en premier ?",
+    "information": false
+  },
+  {
+    "nom": "Photographie de produits",
+    "familles": [
+      "Services aux commerçants"
+    ],
+    "prix": "99 €",
+    "unite": "cinq vues simples en lumière naturelle sur place",
+    "texte": "Je réalise sur place cinq vues de vos produits en lumière naturelle pour illustrer votre boutique en ligne.",
+    "question": "Quels produits souhaitez-vous montrer sur ces cinq vues ?",
+    "information": false
+  },
+  {
+    "nom": "Préparation de commandes",
+    "familles": [
+      "Services aux commerçants"
+    ],
+    "prix": "68 €",
+    "unite": "2 h, emballages client",
+    "texte": "Je prépare un lot de commandes sur place pendant deux heures avec vos emballages et vous signale les articles manquants.",
+    "question": "Combien de commandes comporte le lot à préparer ?",
+    "information": false
+  },
+  {
+    "nom": "Distribution de prospectus",
+    "familles": [
+      "Services aux commerçants"
+    ],
+    "prix": "65 €",
+    "unite": "2 h, supports client",
+    "texte": "Je distribue de la main à la main vos prospectus pendant deux heures sur un secteur autorisé et vous rends les exemplaires restants.",
+    "question": "Quel secteur souhaitez-vous couvrir ?",
+    "information": false
+  },
+  {
+    "nom": "Réalisation d’enquêtes de satisfaction",
+    "familles": [
+      "Services aux commerçants"
+    ],
+    "prix": "45 €",
+    "unite": "1 h, questionnaire fourni",
+    "texte": "Je recueille pendant une heure les réponses volontaires de vos visiteurs à votre questionnaire et vous restitue les résultats anonymes.",
+    "question": "Combien de questions contient votre questionnaire ?",
+    "information": false
+  },
+  {
+    "nom": "Client mystère",
+    "familles": [
+      "Tests et contrôle qualité"
+    ],
+    "prix": "49 €",
+    "unite": "visite de 30 min et synthèse, sans avance",
+    "texte": "Je réalise une visite de trente minutes selon votre scénario sans avance de frais et vous remets une synthèse factuelle de l’expérience client.",
+    "question": "Quelle étape de l’accueil souhaitez-vous observer ?",
+    "information": false
+  },
+  {
+    "nom": "Test d’applications et de sites internet",
+    "familles": [
+      "Tests et contrôle qualité"
+    ],
+    "prix": "89 €",
+    "unite": "parcours de huit étapes, un appareil et rapport",
+    "texte": "Je reproduis sur un appareil un parcours de huit étapes maximum et vous livre un rapport illustré des difficultés rencontrées.",
+    "question": "Quelle tâche l’utilisateur doit-il pouvoir terminer ?",
+    "information": false
+  },
+  {
+    "nom": "Vérification de formulaires en ligne",
+    "familles": [
+      "Tests et contrôle qualité"
+    ],
+    "prix": "49 €",
+    "unite": "dix champs, deux scénarios",
+    "texte": "Je vérifie jusqu’à dix champs avec deux jeux de données fictives, l’un valide et l’autre incomplet, et je relève les messages affichés.",
+    "question": "Quel formulaire souhaitez-vous contrôler dans votre espace de test ?",
+    "information": false
+  },
+  {
+    "nom": "Relecture de notices et modes d’emploi",
+    "familles": [
+      "Tests et contrôle qualité"
+    ],
+    "prix": "59 €",
+    "unite": "quatre pages, clarté et cohérence",
+    "texte": "Je relis quatre pages de votre notice et propose des reformulations pour les étapes ambiguës ou les termes incohérents.",
+    "question": "À quel public cette notice est-elle destinée ?",
+    "information": false
+  },
+  {
+    "nom": "Tests de parcours d’achat",
+    "familles": [
+      "Tests et contrôle qualité"
+    ],
+    "prix": "89 €",
+    "unite": "huit étapes, commande simulée et rapport",
+    "texte": "Je simule une commande en huit étapes maximum sur votre environnement de test et documente les obstacles rencontrés sans paiement réel.",
+    "question": "Quel scénario de commande faut-il reproduire ?",
+    "information": false
+  },
+  {
+    "nom": "Signalement d’erreurs dans des catalogues",
+    "familles": [
+      "Tests et contrôle qualité"
+    ],
+    "prix": "49 €",
+    "unite": "dix références et tableau des anomalies",
+    "texte": "Je rapproche dix références de votre catalogue de vos documents fournisseurs et consigne chaque écart dans un tableau avec sa source.",
+    "question": "Quelle version du catalogue souhaitez-vous comparer ?",
+    "information": false
+  },
+  {
+    "nom": "Vérification de l’accessibilité d’un site",
+    "familles": [
+      "Tests et contrôle qualité"
+    ],
+    "prix": "99 €",
+    "unite": "trois pages, clavier et lisibilité, relevé non certifiant",
+    "texte": "Je parcours trois pages au clavier et relève les difficultés de navigation et de lecture dans un compte rendu non certifiant.",
+    "question": "Quelles trois pages sont essentielles pour vos visiteurs ?",
+    "information": false
+  },
+  {
+    "nom": "Livraison à vélo",
+    "familles": [
+      "Logistique de proximité"
+    ],
+    "prix": "15 €",
+    "unite": "course de 20 min en zone proche",
+    "texte": "Je propose une course à vélo de vingt minutes dans le quartier pour un colis léger déjà réglé, avec confirmation de remise.",
+    "question": "Quel trajet faut-il effectuer entre le retrait et la livraison ?",
+    "information": true
+  },
+  {
+    "nom": "Transport de petits objets",
+    "familles": [
+      "Logistique de proximité"
+    ],
+    "prix": "19 €",
+    "unite": "25 min, petit objet assuré",
+    "texte": "Je propose un trajet de vingt-cinq minutes pour remettre un petit objet à votre destinataire après vérification de sa couverture d’assurance.",
+    "question": "Quel objet faut-il transporter ?",
+    "information": true
+  },
+  {
+    "nom": "Mise sous pli",
+    "familles": [
+      "Logistique de proximité"
+    ],
+    "prix": "60 €",
+    "unite": "2 h, consommables fournis",
+    "texte": "Je prépare vos envois pendant deux heures avec les documents et enveloppes fournis, puis je vous indique le nombre de plis prêts à poster.",
+    "question": "Combien de documents faut-il insérer dans chaque enveloppe ?",
+    "information": false
+  }
+]
