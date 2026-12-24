@@ -4,7 +4,7 @@
     "familles": [
       "Animaux"
     ],
-    "prix": "15 €",
+    "prix": "11 €",
     "unite": "promenade individuelle de 30 min",
     "texte": "Une sortie individuelle de 30 minutes reprend le parcours habituel de votre chien.",
     "question": "Comment réagit votre chien quand il croise un autre animal ?",
@@ -15,9 +15,9 @@
     "familles": [
       "Animaux"
     ],
-    "prix": "45 €",
+    "prix": "24 €",
     "unite": "présence 2 h chez le client",
-    "texte": "La formule prévoit deux heures de présence chez vous en suivant les habitudes de votre chien.",
+    "texte": "Présence de deux heures chez vous selon les habitudes de votre chien, sous réserve d’ouverture de ce service.",
     "question": "Quelle routine souhaitez-vous conserver pendant ces deux heures ?",
     "information": true
   },
@@ -26,8 +26,8 @@
     "familles": [
       "Animaux"
     ],
-    "prix": "Sur devis",
-    "unite": "nuit, selon espèce et conditions",
+    "prix": "20 €",
+    "unite": "nuit pour un chien, autres espèces sur devis",
     "texte": "L’étude de l’accueil à la nuitée tient compte des besoins de votre animal et des conditions d’hébergement.",
     "question": "Pour quelle espèce cherchez-vous un hébergement ?",
     "information": true
@@ -37,7 +37,7 @@
     "familles": [
       "Animaux"
     ],
-    "prix": "15 €",
+    "prix": "12 €",
     "unite": "visite 25 min",
     "texte": "Une visite de 25 minutes prévoit eau, nourriture et nouvelles de votre animal selon vos consignes.",
     "question": "Quels gestes faut-il prévoir à chaque passage ?",
@@ -48,7 +48,7 @@
     "familles": [
       "Animaux"
     ],
-    "prix": "39 €",
+    "prix": "16 €",
     "unite": "1 h sans transport motorisé",
     "texte": "Vous gardez votre animal avec vous pendant le trajet à pied et je vous aide à repérer le chemin jusqu’à la clinique.",
     "question": "Quelle est la durée estimée du trajet à pied ?",
@@ -59,7 +59,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "29 €",
+    "prix": "12 €",
     "unite": "45 min, achats prépayés",
     "texte": "Le service couvre un panier prépayé de produits sans réfrigération livré dans le quartier.",
     "question": "Quel poids représente votre panier ?",
@@ -70,7 +70,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "17 €",
+    "prix": "8 €",
     "unite": "retrait 20 min",
     "texte": "Le retrait au point relais comprend la remise en main propre après vérification des conditions de procuration.",
     "question": "Le point relais autorise-t-il le retrait par un tiers ?",
@@ -82,7 +82,7 @@
       "Conciergerie de quartier",
       "Logistique de proximité"
     ],
-    "prix": "17 €",
+    "prix": "8 €",
     "unite": "retrait 20 min",
     "texte": "Votre commande déjà réglée est retirée en boutique et remise en main propre dans le quartier.",
     "question": "Quel est le volume de la commande prête à retirer ?",
@@ -93,7 +93,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "17 €",
+    "prix": "8 €",
     "unite": "dépôt 20 min",
     "texte": "Le dépôt au pressing de votre choix comprend la restitution du ticket et suppose un règlement direct de votre part.",
     "question": "Combien de pièces souhaitez-vous déposer ?",
@@ -104,7 +104,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "19 €",
+    "prix": "10 €",
     "unite": "rendez-vous de 20 min",
     "texte": "Sur votre accord écrit, les clés sont confiées à la personne désignée contre reçu.",
     "question": "Quel créneau avez-vous convenu pour la remise ?",
@@ -115,7 +115,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "25 €",
+    "prix": "10 €",
     "unite": "présence 30 min",
     "texte": "Sur votre autorisation écrite, la visite couvre l’ouverture au professionnel désigné sans réception des travaux.",
     "question": "Quelle durée de présence l’intervention exige-t-elle ?",
@@ -126,7 +126,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "35 €",
+    "prix": "16 €",
     "unite": "attente 1 h",
     "texte": "Une heure de présence sur place permet d’accueillir le livreur et de vous signaler son passage.",
     "question": "Quelle plage de livraison le transporteur annonce-t-il ?",
@@ -137,7 +137,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "23 €",
+    "prix": "10 €",
     "unite": "passage 25 min et compte rendu",
     "texte": "Un passage ponctuel permet de vérifier visuellement les points convenus, comme une fuite apparente, et de vous en rendre compte.",
     "question": "Quels points souhaitez-vous faire vérifier ?",
@@ -148,7 +148,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "15 €",
+    "prix": "6 €",
     "unite": "passage 15 min",
     "texte": "Les enveloppes restent fermées et sont déposées à l’endroit convenu dans le logement.",
     "question": "À quelle fréquence souhaitez-vous vider la boîte aux lettres ?",
@@ -159,7 +159,7 @@
     "familles": [
       "Conciergerie de quartier"
     ],
-    "prix": "18 €",
+    "prix": "8 €",
     "unite": "passage 20 min",
     "texte": "Un passage de 20 minutes permet d’arroser vos pots selon les quantités indiquées.",
     "question": "Combien de pots faut-il arroser ?",
@@ -170,8 +170,8 @@
     "familles": [
       "Entretien et organisation du domicile"
     ],
-    "prix": "60 €",
-    "unite": "2 h, matériel fourni",
+    "prix": "32 €",
+    "unite": "2 h, matériel et produits du client",
     "texte": "Deux heures de ménage ciblent vos pièces prioritaires avec les produits et le matériel disponibles chez vous.",
     "question": "Quelles pièces souhaitez-vous traiter en priorité ?",
     "information": false
@@ -181,7 +181,7 @@
     "familles": [
       "Entretien et organisation du domicile"
     ],
-    "prix": "35 €",
+    "prix": "16 €",
     "unite": "1 h de plain-pied",
     "texte": "Le nettoyage porte sur les vitres accessibles depuis le sol avec votre matériel.",
     "question": "Combien de faces vitrées sont accessibles depuis le sol ?",
@@ -192,7 +192,7 @@
     "familles": [
       "Entretien et organisation du domicile"
     ],
-    "prix": "35 €",
+    "prix": "20 €",
     "unite": "1 h, meuble simple",
     "texte": "Le montage concerne un petit meuble autonome manipulable seul et sans fixation murale obligatoire.",
     "question": "Quelle référence figure sur la notice du meuble ?",
@@ -203,7 +203,7 @@
     "familles": [
       "Jardinage et extérieur"
     ],
-    "prix": "38 €",
+    "prix": "20 €",
     "unite": "1 h, tondeuse fournie",
     "texte": "Une heure de tonte couvre la zone convenue avec une tondeuse fournie sur place.",
     "question": "Quelle surface de pelouse souhaitez-vous faire tondre ?",
@@ -214,7 +214,7 @@
     "familles": [
       "Jardinage et extérieur"
     ],
-    "prix": "36 €",
+    "prix": "18 €",
     "unite": "1 h",
     "texte": "Le retrait manuel des herbes cible vos massifs prioritaires sans produit chimique.",
     "question": "Quelle surface faut-il désherber ?",
@@ -225,7 +225,7 @@
     "familles": [
       "Jardinage et extérieur"
     ],
-    "prix": "25 €",
+    "prix": "10 €",
     "unite": "30 min",
     "texte": "Une séance de 30 minutes comprend le retrait des feuilles sèches et un dépoussiérage adapté aux plantes.",
     "question": "Quelles plantes souhaitez-vous entretenir ?",
@@ -236,7 +236,7 @@
     "familles": [
       "Jardinage et extérieur"
     ],
-    "prix": "32 €",
+    "prix": "15 €",
     "unite": "45 min hors fournitures",
     "texte": "Le rempotage utilise les pots et le terreau que vous avez préparés.",
     "question": "Quel est le diamètre du plus grand pot à manipuler ?",
@@ -247,7 +247,7 @@
     "familles": [
       "Jardinage et extérieur"
     ],
-    "prix": "24 €",
+    "prix": "10 €",
     "unite": "30 min",
     "texte": "Une demi-heure d’arrosage cible les zones convenues avec votre matériel selon les restrictions locales.",
     "question": "Quelles zones du jardin sont prioritaires ?",
@@ -258,7 +258,7 @@
     "familles": [
       "Jardinage et extérieur"
     ],
-    "prix": "32 €",
+    "prix": "18 €",
     "unite": "1 h",
     "texte": "Les feuilles sont regroupées en une heure à l’endroit convenu sur votre terrain, sans évacuation.",
     "question": "Quelle surface est couverte de feuilles ?",
@@ -269,7 +269,7 @@
     "familles": [
       "Assistance aux particuliers"
     ],
-    "prix": "25 €",
+    "prix": "12 €",
     "unite": "30 min, un courrier",
     "texte": "En 30 minutes, nous repérons ensemble la demande, les pièces mentionnées et la date indiquée dans votre courrier.",
     "question": "Quel passage souhaitez-vous éclaircir sans communiquer de données personnelles ?",
@@ -280,7 +280,7 @@
     "familles": [
       "Assistance aux particuliers"
     ],
-    "prix": "35 €",
+    "prix": "20 €",
     "unite": "une page courante",
     "texte": "Vous recevez un projet de lettre courante d’une page à relire et à envoyer vous-même.",
     "question": "Quel résultat attendez-vous de cette lettre ?",
@@ -291,7 +291,7 @@
     "familles": [
       "Assistance aux particuliers"
     ],
-    "prix": "35 €",
+    "prix": "20 €",
     "unite": "1 h",
     "texte": "En une heure, nous classons ensemble vos papiers par thème et par date en conservant les originaux.",
     "question": "Quelle catégorie de documents souhaitez-vous retrouver plus facilement ?",
@@ -302,7 +302,7 @@
     "familles": [
       "Assistance aux particuliers"
     ],
-    "prix": "35 €",
+    "prix": "20 €",
     "unite": "1 h sur scanner disponible",
     "texte": "Avec votre scanner, les copies sont nommées et rangées dans un dossier sur votre appareil.",
     "question": "Quel type de scanner avez-vous à disposition ?",
@@ -313,7 +313,7 @@
     "familles": [
       "Assistance aux particuliers"
     ],
-    "prix": "19 €",
+    "prix": "10 €",
     "unite": "deux appels maximum",
     "texte": "La formule prévoit jusqu’à deux appels autorisés pour solliciter un créneau selon vos préférences.",
     "question": "Quels créneaux vous conviendraient ?",
@@ -324,7 +324,7 @@
     "familles": [
       "Assistance aux particuliers"
     ],
-    "prix": "39 €",
+    "prix": "20 €",
     "unite": "1 h de tri",
     "texte": "Nous trions ensemble les annonces publiques pendant une heure selon vos critères et vous gardez la main sur les démarches.",
     "question": "Quel est votre budget mensuel charges comprises ?",
@@ -335,7 +335,7 @@
     "familles": [
       "Assistance aux particuliers"
     ],
-    "prix": "39 €",
+    "prix": "20 €",
     "unite": "1 h de recherche",
     "texte": "Une heure de recherche permet de comparer dans un tableau les prix publiés et les prestations incluses.",
     "question": "Quel critère doit primer dans la comparaison ?",
@@ -346,7 +346,7 @@
     "familles": [
       "Assistance aux particuliers"
     ],
-    "prix": "38 €",
+    "prix": "16 €",
     "unite": "accompagnement 1 h",
     "texte": "Une heure d’accompagnement permet de repérer ensemble votre itinéraire à pied ou en transport public, chacun avec son titre.",
     "question": "Quel trajet entre quartiers souhaitez-vous repérer ?",
@@ -357,7 +357,7 @@
     "familles": [
       "Services numériques et informatiques"
     ],
-    "prix": "49 €",
+    "prix": "24 €",
     "unite": "1 h individuelle à distance",
     "texte": "Je vous guide à distance pendant une heure pour refaire vous-même un geste courant sur votre appareil.",
     "question": "Quelle manipulation souhaitez-vous apprendre ?",
@@ -368,7 +368,7 @@
     "familles": [
       "Services numériques et informatiques"
     ],
-    "prix": "49 €",
+    "prix": "35 €",
     "unite": "1 h avec trois exemples et mémo métier",
     "texte": "Je propose trois exercices sur des données fictives et un mémo pour réutiliser les consignes dans votre métier.",
     "question": "Quelle tâche aimeriez-vous simplifier ?",
@@ -379,8 +379,8 @@
     "familles": [
       "Services numériques et informatiques"
     ],
-    "prix": "49 €",
-    "unite": "45 min sur place, imprimante compatible",
+    "prix": "22 €",
+    "unite": "45 min sur place avec une imprimante compatible",
     "texte": "Je propose une séance sur place de 45 minutes pour connecter votre imprimante compatible et lancer une page d’essai.",
     "question": "Quel est le modèle exact de votre imprimante ?",
     "information": false
@@ -390,7 +390,7 @@
     "familles": [
       "Services numériques et informatiques"
     ],
-    "prix": "45 €",
+    "prix": "22 €",
     "unite": "un logiciel, licence fournie",
     "texte": "Je vous accompagne pour installer un logiciel avec votre licence et effectuer une première tâche.",
     "question": "Quel logiciel souhaitez-vous utiliser ?",
@@ -401,7 +401,7 @@
     "familles": [
       "Services numériques et informatiques"
     ],
-    "prix": "45 €",
+    "prix": "22 €",
     "unite": "1 h sur copie",
     "texte": "Je vous propose de classer une copie de vos fichiers pendant une heure selon une règle de nommage facile à reprendre.",
     "question": "Quels documents avez-vous du mal à retrouver ?",
@@ -412,7 +412,7 @@
     "familles": [
       "Services numériques et informatiques"
     ],
-    "prix": "49 €",
+    "prix": "25 €",
     "unite": "1 h, support client, délai de transfert à borner",
     "texte": "Je vous accompagne pendant une heure pour copier vos dossiers sur votre support et vérifier l’ouverture de quelques fichiers.",
     "question": "Quel volume souhaitez-vous sauvegarder ?",
@@ -423,7 +423,7 @@
     "familles": [
       "Services numériques et informatiques"
     ],
-    "prix": "45 €",
+    "prix": "25 €",
     "unite": "1 h, sans restauration",
     "texte": "Je propose une heure de numérisation et de classement de vos photos anciennes, sans retouche des images.",
     "question": "Dans quel format se présentent les originaux ?",
@@ -489,9 +489,9 @@
     "familles": [
       "Services numériques et informatiques"
     ],
-    "prix": "29 €",
-    "unite": "30 min, ou 49 € pour 1 h",
-    "texte": "Je vous guide à distance pendant 30 minutes pour examiner un blocage en vous laissant la main sur votre appareil.",
+    "prix": "15 €",
+    "unite": "30 min, ou 25 € pour 1 h",
+    "texte": "Je vous guide à distance pour résoudre un problème précis, en vous laissant la main sur vos identifiants.",
     "question": "À quelle étape le problème apparaît-il ?",
     "information": false
   },
@@ -500,7 +500,7 @@
     "familles": [
       "Écriture, communication et traduction"
     ],
-    "prix": "29 €",
+    "prix": "15 €",
     "unite": "une page existante",
     "texte": "Je reformule votre courrier d’une page pour que le destinataire repère dès le début votre demande et les faits utiles.",
     "question": "Quelle réponse attendez-vous du destinataire ?",
@@ -511,7 +511,7 @@
     "familles": [
       "Écriture, communication et traduction"
     ],
-    "prix": "29 €",
+    "prix": "15 €",
     "unite": "1 000 mots, orthographe seule",
     "texte": "Je corrige l’orthographe de votre texte de 1 000 mots maximum en conservant votre style.",
     "question": "Combien de mots comporte le texte ?",
@@ -522,7 +522,7 @@
     "familles": [
       "Écriture, communication et traduction"
     ],
-    "prix": "39 €",
+    "prix": "29 €",
     "unite": "10 min audio clair, deux voix",
     "texte": "Je retranscris dix minutes d’entretien clair en distinguant les deux voix dans le document.",
     "question": "Combien de personnes parlent dans l’extrait ?",
@@ -533,7 +533,7 @@
     "familles": [
       "Écriture, communication et traduction"
     ],
-    "prix": "49 €",
+    "prix": "39 €",
     "unite": "5 min vidéo, même langue",
     "texte": "Je prépare des sous-titres synchronisés dans la langue de votre vidéo pour un extrait de cinq minutes maximum.",
     "question": "Quel format de sous-titres utilisez-vous ?",
@@ -544,8 +544,8 @@
     "familles": [
       "Écriture, communication et traduction"
     ],
-    "prix": "35 €",
-    "unite": "300 mots courants, paire linguistique maîtrisée",
+    "prix": "30 €",
+    "unite": "300 mots courants, selon les langues demandées",
     "texte": "Je propose une traduction non certifiée de 300 mots courants après vérification des langues demandées.",
     "question": "Quelle combinaison de langues recherchez-vous ?",
     "information": false
@@ -555,7 +555,7 @@
     "familles": [
       "Écriture, communication et traduction"
     ],
-    "prix": "89 €",
+    "prix": "55 €",
     "unite": "CV et lettre pour une offre",
     "texte": "Je prépare un CV et une lettre pour une offre précise en m’appuyant sur les expériences que vous confirmez.",
     "question": "Quelle annonce souhaitez-vous cibler ?",
